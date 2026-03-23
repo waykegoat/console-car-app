@@ -1,0 +1,21 @@
+{
+    "name": "cgcgcgcgj",
+    "version": "1.0.0",
+    "description": "",
+    "license": "ISC",
+    "author": "",
+    "type": "commonjs",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "dev": "npm run build && node dist/index.js"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^8.2.10",
+        "@types/node": "^20.0.0",
+        "typescript": "^5.0.0"
+    },
+    "dependencies": {
+        "inquirer": "^8.2.6"
+    }
+}
